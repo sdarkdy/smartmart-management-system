@@ -1,1 +1,1 @@
-# SmartMart-UAE-Store-Operations-and-Inventory-Management-System
+# SmartMart-Store-Operations-and-Inventory-Management-System
